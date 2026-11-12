@@ -1,9 +1,11 @@
+<!--
 ## Hi there 👋
+-->
 
 <h1 align="center">
     <img src="./welcome.png" alt="Welcome" style="width: 80%; height: auto;">
     <br>
-    ✨I'm <a href="https://adjmatrix.site/" target="_blank">Ria</a>, an incoming student in the <a href="https://en.wikipedia.org/wiki/University_of_Tokyo" target="_blank">UTokyo</a>.✨
+    ✨I'm <a href="https://adjmatrix.site/" target="_blank">Ria</a>, a M1 student in the <a href="https://en.wikipedia.org/wiki/University_of_Tokyo" target="_blank">UTokyo</a>.✨
     <br>
     Contact me on <a href="mailto:adjmatrix@outlook.com">adjmatrix@outlook.com</a>
 </h1>
